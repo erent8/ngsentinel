@@ -114,3 +114,5 @@ cd backend; python -m pytest -q
 ## License
 
 [MIT](LICENSE)
+
+<!-- last-updated: 2026-12-31 00:30:01 -->
